@@ -1,10 +1,8 @@
-# CLAUDE.md
-
-This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
+# Gakugame landing page
 
 ## Project Overview
 
-This is a static landing page for the Manuscript Bible app, hosted via GitHub Pages at gakugame.app.
+This is a static landing page for the Gakugame WaniKani companion app, hosted via GitHub Pages at gakugame.app.
 
 ## Development
 
